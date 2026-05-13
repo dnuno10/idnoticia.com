@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --background: #ffffff; --foreground: #0b0f0c; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: Inter, Arial, sans-serif; }
+a { text-decoration: none; }
+.article-body p { margin-bottom: 1.35rem; line-height: 1.82; color: #202428; font-size: 1.08rem; }
+.article-body h2 { font-size: 1.65rem; line-height: 1.15; margin: 2.1rem 0 1rem; font-weight: 900; letter-spacing: -0.03em; }
+.focus-ring { @apply focus:outline-none focus:ring-2 focus:ring-neon focus:ring-offset-2; }
+.container-news { @apply mx-auto w-full max-w-[1360px] px-4 sm:px-6 lg:px-8; }
+.kicker { @apply text-xs font-black uppercase tracking-[0.12em] text-neon; }
+.card-title { @apply font-display text-xl leading-tight tracking-tight; }

@@ -1,0 +1,4 @@
+import type { Metadata } from 'next';
+import { site } from '@/lib/site';
+export const metadata: Metadata = { title: 'Política de privacidad', description: 'Política de privacidad de AI Noticia.', alternates: { canonical: `${site.domain}/privacidad` } };
+export default function PrivacyPage(){return <main className="container-news py-16"><div className="max-w-3xl"><p className="kicker">Privacidad</p><h1 className="mt-3 font-display text-5xl tracking-tight">Política de privacidad</h1><p className="mt-6 text-lg leading-9 text-black/65">AI Noticia puede recopilar correo electrónico cuando el usuario se suscribe al newsletter. No vendemos datos personales. Al integrar herramientas como analytics, AdSense o plataformas de newsletter, deberás actualizar esta política con los proveedores reales utilizados.</p></div></main>}
